@@ -1,3 +1,26 @@
 ## Sprites:
 
+
 <img width="256" alt="Personatges goonies" src="https://github.com/algars15/TheGoonies-Game/assets/160216293/e2008292-ed78-4868-b5a3-4796fa07a7e8">
+
+
+## Level art
+
+### Level 1
+
+![Captura de pantalla 2024-03-10 191713](https://github.com/algars15/TheGoonies-Game/assets/160216136/4012093f-160d-4050-9b82-52b432d036a2)![Captura de pantalla 2024-03-10 191734](https://github.com/algars15/TheGoonies-Game/assets/160216136/3cfc2a8d-06a1-45b1-b983-d8f45017b223)
+
+
+### Level 2
+
+![Captura de pantalla 2024-03-10 191942](https://github.com/algars15/TheGoonies-Game/assets/160216136/57bebd5e-54cb-4b22-8ee2-aa43f9d928b1)
+
+
+### Level 3
+
+![Captura de pantalla 2024-03-10 192105](https://github.com/algars15/TheGoonies-Game/assets/160216136/887ea060-1a4d-4df1-b85b-e7e2fb4b3010)
+
+
+### Level 4
+
+![Captura de pantalla 2024-03-10 192220](https://github.com/algars15/TheGoonies-Game/assets/160216136/8a6e46c1-e055-4d3c-8814-da6be85f97f2)
