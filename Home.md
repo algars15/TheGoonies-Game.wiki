@@ -8,13 +8,9 @@ This game is an adventure and platform game where players take on the role of Mi
 
 ## The students involved
 
-Manel Montes
+### Manel Montes / Martí Mira
 
-![Manel](https://github.com/algars15/TheGoonies-Game/assets/160216293/f3454410-e5c4-4885-a78d-a663581d6cef)![Marti](https://github.com/algars15/TheGoonies-Game/assets/160216293/c350a43c-4e59-43e6-a1fc-167ad48faa65)
-
-Martí Mira
-
-![Marti](https://github.com/algars15/TheGoonies-Game/assets/160216293/c350a43c-4e59-43e6-a1fc-167ad48faa65)
+![Manel](https://github.com/algars15/TheGoonies-Game/assets/160216293/1e96dcfc-49ec-4f72-904c-cdf1171ac65b)![Marti](https://github.com/algars15/TheGoonies-Game/assets/160216293/c350a43c-4e59-43e6-a1fc-167ad48faa65)
 
 
 ## Index of sections
