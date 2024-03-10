@@ -1,4 +1,4 @@
-# Team Logo
+# Tartaria Games Project 1: The Goonies for MSX
 
 ![Tartaria games](https://github.com/algars15/TheGoonies-Game/assets/160216293/83989746-22d8-4751-a077-b39cfca23f1a)
 
