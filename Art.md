@@ -44,7 +44,8 @@ We find the game manual, so we decide to use it because it explains a little bit
 
 ### Level 4
 
-![Captura de pantalla 2024-03-10 192220](https://github.com/algars15/TheGoonies-Game/assets/160216136/8a6e46c1-e055-4d3c-8814-da6be85f97f2)
+![Captura de pantalla 2024-03-10 195522](https://github.com/algars15/TheGoonies-Game/assets/160216136/64fb6061-9233-4079-af00-d659c3a82e8d)
+
 
 ## Sprites:
 
