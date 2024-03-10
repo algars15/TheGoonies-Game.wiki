@@ -1,3 +1,9 @@
+# Team Logo
+
+![Tartaria games](https://github.com/algars15/TheGoonies-Game/assets/160216293/83989746-22d8-4751-a077-b39cfca23f1a)
+
+_"Tartaria Games" logo_
+
 ## Game title and game description.
 
 ![Caratula goonies](https://github.com/algars15/TheGoonies-Game/assets/160216293/c4b5ff37-66ca-45c5-8d05-8d82afdd9162)
