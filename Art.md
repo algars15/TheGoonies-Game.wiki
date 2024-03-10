@@ -33,9 +33,7 @@ All these levels are separate in 4 stages, but we decide to make it all together
 ![Captura de pantalla 2024-03-10 191713](https://github.com/algars15/TheGoonies-Game/assets/160216136/4012093f-160d-4050-9b82-52b432d036a2)![Captura de pantalla 2024-03-10 191734](https://github.com/algars15/TheGoonies-Game/assets/160216136/3cfc2a8d-06a1-45b1-b983-d8f45017b223)
 
 In level 1 the color palette is carefully chosen to set the mood and atmosphere of the underground caverns while enhancing gameplay visibility and clarity. 
-The predominant colors used in the first level are earthy and natural tones, such as browns, grays, and greens. These colors evoke the feeling of being deep underground, surrounded by rock formations and cavern walls. Dark shades are used to create a sense of mystery and suspense in the underground environment. Deep blacks and dark blues add depth and contrast to the caverns, creating shadows and highlighting key elements of the level. These dark shades also serve to enhance the game's atmospheric lighting effects, such as flickering torches and glowing crystals. 
-
-To add visual interest and variety to the level, accent colors are used sparingly throughout. Brighter hues such as yellow, orange, and red are strategically placed to draw attention to important gameplay elements, such as collectible items, interactive objects, and hazards. These accent colors help guide the player's eye and provide visual cues for navigation and exploration. 
+The predominant colors used in the first level are earthy and natural tones, such as browns, grays, and greens. These colors evoke the feeling of being deep underground, surrounded by rock formations and cavern walls. Dark shades are used to create a sense of mystery and suspense in the underground environment. 
 
 
 ### Level 2
