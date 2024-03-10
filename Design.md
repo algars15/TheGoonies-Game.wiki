@@ -59,3 +59,12 @@ Difficulty: Moderate.
 Gray raincoat: no damage from water droplets
 
 ![Captura de pantalla 2024-03-10 182650](https://github.com/algars15/TheGoonies-Game/assets/160216136/eb0f9cad-8f33-4202-b5e1-e1f721fb2513)
+
+### Enemies
+
+Yellow man
+
+Skeletons heads
+
+## Level 4
+
