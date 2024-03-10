@@ -1,1 +1,20 @@
-Welcome to the TheGoonies-Game wiki!
+## Game title and game description.
+
+![Caratula goonies](https://github.com/algars15/TheGoonies-Game/assets/160216293/c4b5ff37-66ca-45c5-8d05-8d82afdd9162)
+
+"The Goonies" was created and published by Konami, a prominent Japanese video game company, in 1986. This adaptation of the classic adventure film was developed for various platforms of the time, including the MSX and NES. 
+This game is an adventure and platform game where players take on the role of Mikey, the leader of a group of children called the Goonies. The objective is to find the lost treasure of the pirate One-Eyed Willy to save their home from demolition.
+
+
+## The students involved
+
+Manel Montes
+
+![Manel](https://github.com/algars15/TheGoonies-Game/assets/160216293/f3454410-e5c4-4885-a78d-a663581d6cef)
+
+Martí Mira
+
+![Marti](https://github.com/algars15/TheGoonies-Game/assets/160216293/c350a43c-4e59-43e6-a1fc-167ad48faa65)
+
+
+## Index of sections
