@@ -40,13 +40,13 @@ The predominant colors used in the first level are earthy and natural tones, suc
 
 ![Captura de pantalla 2024-03-10 191942](https://github.com/algars15/TheGoonies-Game/assets/160216136/57bebd5e-54cb-4b22-8ee2-aa43f9d928b1)
 
-In level 2 the tonality of the game changes because the level happens on a cave more deep, so the colors are darker and colder, the color preference in this level is the color blue and his variants. The sprites as doors or enemies are in the same tone, so the only thing that changes is the color of  the platform. 
+In level 2 the tonality of the game changes because the level happens on a cave more deep, so the colors are darker and colder, the color preference in this level is the color blue and his variants. The sprites as doors or enemies are in the same tone, so the only thing that changes is the color of the platform. 
 
 ### Level 3
 
 ![Captura de pantalla 2024-03-10 192105](https://github.com/algars15/TheGoonies-Game/assets/160216136/887ea060-1a4d-4df1-b85b-e7e2fb4b3010)
 
-In level 3 we come back from the deep cave and the tones are the same that in the first level. The only difference is that this level have more water so the luminosity of the level changes. 
+In level 3 we come back from the deep cave and the tones are the same that in the first level. The only difference is that this level have more water, so the luminosity of the level changes. 
 
 ### Level 4
 
