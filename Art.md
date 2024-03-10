@@ -3,12 +3,16 @@ The Goonies embody a mood that seamlessly blends elements of adventure, nostalgi
 
 ## Covers
 
-There are a few covers about the game in MSX: 
+There is only a cover about the game in MSX. All the others are the same but in different language.
 
 ![1](https://images.generation-msx.nl/cover/cbf7b927.jpg)
 
 This cover is from the Japan's version
 
+
+## Game Manual
+
+We find the game manual 
 
 
 
