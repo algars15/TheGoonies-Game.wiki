@@ -1,5 +1,4 @@
-Welcome to the TheGoonies-Game wiki!
-
+# # Page content
 
 ![My Unicorn](https://github.com/unicorn.png)
 
