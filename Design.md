@@ -78,6 +78,8 @@ Skeleton head: An enemy that moves horizontally, although you can also find him 
 
 ## Level 4
 
+Difficulty: Hard
+
 ### Items/Power-ups: 
 Coin: 500 point
 
