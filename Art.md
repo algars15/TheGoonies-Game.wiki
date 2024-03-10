@@ -12,11 +12,16 @@ This cover is from the Japan's version
 
 ## Game Manual
 
-We find the game manual 
+We find the game manual, so we decide to use it because it explains a little bit of the story of the game and his characters.
+ 
+
+![Captura de pantalla 2024-03-10 195125](https://github.com/algars15/TheGoonies-Game/assets/160216136/d5882ef1-a5d7-4a2e-96c1-62883d0c8e63)
 
 
+![Captura de pantalla 2024-03-10 195149](https://github.com/algars15/TheGoonies-Game/assets/160216136/683c3251-8fb0-4a27-a929-e5cccbba024f)
 
 
+![Captura de pantalla 2024-03-10 195205](https://github.com/algars15/TheGoonies-Game/assets/160216136/547f089e-859c-4bf6-98e7-e6a0ffe97c27)
 
 
 
