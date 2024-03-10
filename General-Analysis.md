@@ -25,3 +25,30 @@ The game was released in 1986, capitalizing on the success of the film "The Goon
 ![Gameplay](https://www.retrogames.cz/games/116/NES_01.gif)
 
 # Technical Profile
+
+We have used the technical profile for the MSX system, as is the supposed console that we are developing for and the first one for which the game was released. 
+
+* **CPU**: MSX systems are equipped with various processors, including the [Zilog Z80](https://ca.wikipedia.org/wiki/Zilog_Z80]), which is a common choice for many MSX models. The Z80 is an 8-bit microprocessor known for its compatibility with a wide range of software.
+
+   ![CPU](https://upload.wikimedia.org/wikipedia/commons/thumb/d/dc/Z280_PLCC_1987.png/200px-Z280_PLCC_1987.png)
+
+* **GPU**: MSX computers feature built-in graphics chips capable of displaying 2D graphics in resolutions, typically ranging from 256x192 to 512x212 pixels, depending on the specific model.
+
+*** Memory**: MSX systems typically include both RAM and ROM. Common RAM sizes for MSX systems range from 16 KB to 512 KB. The size of the ROM also varies depending on the model, typically ranging from 16 KB to 64 KB.
+
+* **Audio Hardware**: MSX computers are equipped with sound chips capable of producing audio output, typically with support for multiple channels and waveforms. Some common sound chips used in MSX systems include the AY-3-8910 and the Yamaha YM2149.
+
+![audio1](https://upload.wikimedia.org/wikipedia/commons/thumb/4/40/AY-3-8910.jpg/250px-AY-3-8910.jpg)      ![audio2](https://upload.wikimedia.org/wikipedia/commons/thumb/9/96/YM2149_01.jpg/250px-YM2149_01.jpg)
+
+
+* **Frames per second**: frame rates commonly range from 50 to 60 frames per second (fps), depending on the region and hardware setup.
+
+* **Sprite size**: sprite sizes can vary depending on the specific graphics hardware and the capabilities of the system. However, a common sprite size on MSX systems is 8x8 pixels. This means that each sprite occupies a 8x8 pixel area on the screen. Some MSX systems may support larger sprite sizes, such as 16x16 pixels or even 32x32 pixels, depending on the capabilities of the graphics hardware.  
+
+# History of the game
+
+The game was developed for the MSX platform, a standardized home computer architecture popular in the 1980s. MSX systems were produced by various manufacturers, including Sony, Panasonic, and Toshiba, and featured compatible hardware specifications. It saw releases on multiple platforms, including the MSX, Nintendo Entertainment System (NES), and other systems. Each version was tailored to the specific hardware capabilities of its target platform, with variations in graphics, sound, and gameplay mechanics.
+
+![MSX](https://i.ebayimg.com/images/g/uAoAAOSw3VhijoxW/s-l1200.webp)
+
+"The Goonies" remains a notable entry in Konami's early catalog and holds nostalgic value for fans of the movie and retro gaming enthusiasts. Despite not achieving the same level of recognition as some of Konami's other franchises, this game retains a dedicated fan base and continues to be remembered fondly by gamers who experienced it during the MSX era. Its association with the popular film and its status as one of the early adaptations of movies into video games contribute to its lasting legacy in gaming history.
