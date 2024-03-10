@@ -1,7 +1,19 @@
-## Sprites:
+# Mood analysis and Concept Art 
+The Goonies embody a mood that seamlessly blends elements of adventure, nostalgia, and whimsy. The game's mood is steeped in the spirit of adventure, with players navigating through treacherous caverns, solving puzzles, and facing off against a variety of enemies. Despite the dangers that lurk within the caverns, there's a lighthearted and whimsical tone to the game. 
+
+## Covers
+
+There are a few covers about the game in MSX: 
+
+![1](https://images.generation-msx.nl/cover/cbf7b927.jpg)
+
+This cover is from the Japan's version
 
 
-<img width="256" alt="Personatges goonies" src="https://github.com/algars15/TheGoonies-Game/assets/160216293/e2008292-ed78-4868-b5a3-4796fa07a7e8">
+
+
+
+
 
 
 ## Level art
@@ -24,3 +36,8 @@
 ### Level 4
 
 ![Captura de pantalla 2024-03-10 192220](https://github.com/algars15/TheGoonies-Game/assets/160216136/8a6e46c1-e055-4d3c-8814-da6be85f97f2)
+
+## Sprites:
+
+
+<img width="256" alt="Personatges goonies" src="https://github.com/algars15/TheGoonies-Game/assets/160216293/e2008292-ed78-4868-b5a3-4796fa07a7e8">
