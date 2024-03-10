@@ -25,3 +25,8 @@ Both of us are going to take care the same aspects so we can defend ourselfs in 
 
 ## Index of sections
 
+* [ART](https://github.com/algars15/TheGoonies-Game/wiki/Art)
+* [AUDIO](https://github.com/algars15/TheGoonies-Game/wiki/Audio)
+* [DESIGN](https://github.com/algars15/TheGoonies-Game/wiki/Design)
+* [GENERAL ANALYSIS](https://github.com/algars15/TheGoonies-Game/wiki/General-Analysis)
+* [UI](https://github.com/algars15/TheGoonies-Game/wiki/UI)
