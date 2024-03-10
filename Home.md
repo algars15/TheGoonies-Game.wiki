@@ -6,8 +6,8 @@ _"Tartaria Games" logo_
 
 ## Game title and game description.
 
+![Goonies title](https://github.com/algars15/TheGoonies-Game/assets/160216293/769292de-fbc8-4eef-8b39-ce5846cb1c6f)
 
-![Goonies_-_MSX_-_Introduction](https://github.com/algars15/TheGoonies-Game/assets/160216293/786b85c9-3e3d-4a0e-b3e9-cfd81fb56470)
 
 "The Goonies" was created and published by Konami, a prominent Japanese video game company, in 1986. This adaptation of the classic adventure film was developed for various platforms of the time, including the MSX and NES. 
 This game is an adventure and platform game where players take on the role of Mikey, the leader of a group of children called the Goonies. The objective is to find the lost treasure of the pirate One-Eyed Willy to save their home from demolition.
